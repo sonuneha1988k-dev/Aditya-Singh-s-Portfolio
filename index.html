@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Singh | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-image: url("back.png");
+      background-repeat: repeat;
+      background-size: 400px;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Intro Section */
+    .intro {
+      text-align: center;
+      margin-top: 80px;
+      padding: 20px;
+    }
+
+    .intro h1 {
+      margin: 10px 0;
+      line-height: 1.2;
+    }
+
+    .intro h1:first-child {
+      font-size: 40px;
+      font-weight: 300;
+    }
+
+    .intro h1:nth-child(2) {
+      font-size: 30px;
+      font-weight: 300;
+    }
+
+    .intro h1:last-child {
+      font-size: 50px;
+      font-weight: bold;
+      color: #00bfff;
+    }
+
+    /* Content Section */
+    .content {
+      max-width: 900px;
+      margin: 40px auto;
+      text-align: center;
+      padding: 20px;
+      color: #ddd;
+    }
+
+    .content p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* Buttons */
+    .btn {
+      background: linear-gradient(90deg, #0066ff, #00ccff);
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s ease;
+      margin: 10px;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: linear-gradient(120deg, #00ccff, #0066ff);
+      transform: translateY(-3px);
+      box-shadow: 0 0 15px rgba(0, 204, 255, 0.6);
+    }
+
+    /* Image Styling */
+    .img, .img2 {
+      width: 320px;
+      height: auto;
+      margin: 30px;
+      border-radius: 18px;
+      box-shadow: 0 15px 35px rgba(0,0,0,.4), 0 0 25px rgba(0,255,255,.3);
+      transition: transform .4s ease, box-shadow .4s ease;
+    }
+
+    .img:hover, .img2:hover {
+      transform: translateY(-8px) scale(1.05);
+      box-shadow: 0 25px 50px rgba(0,0,0,.5), 0 0 40px rgba(0,255,255,.5);
+    }
+
+    .img { float: left; }
+    .img2 { float: right; }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .img, .img2 {
+        float: none;
+        display: block;
+        margin: 20px auto;
+        width: 90%;
+      }
+    }
+    .banner-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50vh; /* reduced height to half the viewport */
+  object-fit: cover; /* keeps proportions while filling */
+  z-index: -1; /* places it behind text/content */
+}
+.ex {
+      font-size: 50px;
+      font-weight: bold;
+      color: #00bfff;
+    }
+    .ai {
+  width: 60px;
+  height: 60px;
+  background-color: orange;
+  border: none;
+  border-radius: 50%; /* makes it a circle */
+  position: fixed; /* stays in place when scrolling */
+  top: 20px;       /* distance from the top */
+  right: 20px;     /* distance from the right */
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: 0.3s ease;
+}
+
+.ai:hover {
+  background-color: darkorange;
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+  </style>
+  <script>
+
+  </script>
+</head>
+<body>
+    <img class="banner" src="banner.png">
+  <div class="intro">
+    <h1><i>Transforming Concepts Into</i></h1>
+    <h1><i>Seamless User</i></h1>
+    <h1><i>Experiences</i></h1>
+  </div>
+
+  <div class="content">
+    <p>Hello 👋! I'm <span style="color:#00bfff;"><i>Aditya Singh</i></span>.</p>
+    <p>A Senior Web Developer with over 11 months of experience building interactive and scalable applications.</p>
+
+    <div>
+      <button class="btn" onclick="window.location.href='https://github.com/sonuneha1988k-dev'">Show My Resume</button>
+      <button class="btn" onclick="window.location.href='https://x.com/AdityaCoderman'">Social Media</button>
+      <button class="btn" onclick="window.location.href='mailto:souneha1988k@gmail.com'">Contact Me</button>
+    </div>
+
+    <div style="margin-top: 60px;">
+      <img src="skills.png" alt="Technical Skills" class="img">
+      <img src="soft.png" alt="Soft Skills" class="img2">
+    </div>
+    <h1 class="ex">Projects</h1>
+    <p>These are the some of the best project of Aditya Singh and you can visit other projects on his resume</p>
+    <button class="btn" onclick="window.location.href='https://installsannata.netlify.app'">Games by Aditya Singh Under his startup Unrealphobia games</button>
+    <button class="btn" onclick="window.location.href='https://nanocode-wvmp.onrender.com'">His Website where he teaches python under is startup NanoTech</button>
+  </div> 
+  <p style="color: white;">Copyright © 2026 Aditya Singh</p>
+  <button class="ai" onclick="document.location.href='terminal.html'">🖥️</button>
+</body>
+</html>
